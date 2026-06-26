@@ -140,3 +140,4 @@ npm run build        # génère le dossier dist/
 
 Puis pousser le dépôt sur GitHub et l'importer dans Vercel (preset « Vite »
 détecté automatiquement). Le dossier de sortie est `dist`.
+# build_my_skill
